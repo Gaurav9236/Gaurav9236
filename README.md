@@ -15,55 +15,249 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
+<div align="center">
+
 # 👋 Hi, I'm Gaurav Yadav
 
-## 🧠 About Me
+### Full Stack Developer • Machine Learning Engineer • AI Enthusiast
 
-```json
-{
-  "name": "Gaurav Yadav",
-  "college": "ABES Engineering College",
-  "degree": "B.Tech CSE (2024-2028)",
-  "building": [
-    "ML Models",
-    "MERN Stack",
-    "AI Tools"
-  ],
-  "project": "Parkinson Detection using Keystroke Dynamics"
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Building+Scalable+Web+Applications;Machine+Learning+Engineer;AI-Powered+Solutions;MERN+Stack+Developer;Always+Learning+Something+New" />
+
+<img src="https://komarev.com/ghpvc/?username=Gaurav9236&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+
+</div>
+
+---
+
+# 🧠 About Me
+
+```javascript
+const gaurav = {
+    role: [
+        "Full Stack Developer",
+        "Machine Learning Engineer",
+        "AI Developer"
+    ],
+
+    education: {
+        college: "ABES Engineering College",
+        degree: "B.Tech Computer Science Engineering",
+        graduation: "2028"
+    },
+
+    interests: [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Deep Learning",
+        "Backend Development",
+        "Cloud Computing"
+    ],
+
+    currentlyLearning: [
+        "System Design",
+        "Docker",
+        "AWS",
+        "Kubernetes",
+        "Advanced MERN"
+    ],
+
+    askMeAbout: [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Python",
+        "Flask",
+        "PyTorch",
+        "REST APIs"
+    ],
+
+    motto:
+        "Building intelligent software that solves real-world problems."
 }
 ```
 
-I'm passionate about AI, Machine Learning and Full Stack Development.
+---
+
+# 🚀 What I Do
+
+💻 Develop modern Full Stack Web Applications
+
+🤖 Build AI & Machine Learning solutions
+
+📊 Train Deep Learning models using PyTorch
+
+⚡ Design scalable REST APIs
+
+🗄️ Work with MongoDB & SQL databases
+
+☁️ Learning Cloud & DevOps
 
 ---
 
-## 🚀 Projects
+# 🚀 Featured Projects
 
-### 🧠 TypeSense
-AI-based Parkinson Detection using Keystroke Dynamics
+## 🧠 TypeSense — AI Parkinson's Detection
 
-- Python
-- Flask
+> AI-powered Parkinson's Detection using Keystroke Dynamics
+
+### Highlights
+
+- LSTM Neural Network
 - PyTorch
-- LSTM
+- Flask Backend
 - Groq API
+- Feature Engineering
+- Deep Learning
+- Real-time Prediction
 
 ---
 
-## 🛠 Tech Stack
+## 🏥 Hospital Management System
 
-![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react)
-![MongoDB](https://img.shields.io/badge/MongoDB-green?style=for-the-badge&logo=mongodb)
+Complete MERN Stack Application
+
+### Features
+
+- JWT Authentication
+- Role Based Access
+- Appointment Booking
+- Doctor Dashboard
+- Admin Panel
+- MongoDB Database
+- REST APIs
 
 ---
 
-## 📈 GitHub Stats
+## 🤖 AI Internship Recommendation System
 
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+Machine Learning based recommendation engine
 
-![Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight)
+- Flask
+- Python
+- TF-IDF
+- NLP
+- Recommendation Engine
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+---
+
+# 💻 Tech Stack
+
+## Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,c,python,java,js" />
+</p>
+
+## Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,react" />
+</p>
+
+## Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask" />
+</p>
+
+## Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+## Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" />
+</p>
+
+## Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux" />
+</p>
+
+---
+
+# 📈 GitHub Statistics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Gaurav9236&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gaurav9236&layout=compact&theme=tokyonight"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=Gaurav9236&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Achievements
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Gaurav9236&theme=tokyonight&column=4"/>
+
+</p>
+
+---
+
+# 🌱 Currently Learning
+
+- Advanced MERN Stack
+- Machine Learning
+- Deep Learning
+- Docker
+- AWS
+- Kubernetes
+- System Design
+- Data Structures & Algorithms
+
+---
+
+# 📚 Current Focus
+
+✔ Building AI-powered products
+
+✔ Solving LeetCode Problems
+
+✔ Learning scalable backend architecture
+
+✔ Exploring LLM Applications
+
+✔ Improving System Design Skills
+
+---
+
+# 📫 Connect With Me
+
+<p>
+
+<a href="https://github.com/Gaurav9236">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/gaurav-yadav-52ba88323">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+## ⚡ Fun Fact
+
+> I enjoy building AI products that bridge Machine Learning and Full Stack Development.
+
+⭐ Thanks for visiting my profile!
+
+</div>

@@ -1,29 +1,18 @@
-
-
-<!--
-**Gaurav9236/Gaurav9236** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
 <div align="center">
 
 # 👋 Hi, I'm Gaurav Yadav
 
-### Full Stack Developer • Machine Learning Engineer • AI Enthusiast
+### 🚀 Full Stack Developer | 🤖 Machine Learning Engineer | 💡 AI Enthusiast
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Building+Scalable+Web+Applications;Machine+Learning+Engineer;AI-Powered+Solutions;MERN+Stack+Developer;Always+Learning+Something+New" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;Machine+Learning+Engineer;Building+AI+Powered+Applications;MERN+Stack+Developer;Always+Learning+New+Technologies"/>
+
+<br>
 
 <img src="https://komarev.com/ghpvc/?username=Gaurav9236&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+
+<img src="https://img.shields.io/github/followers/Gaurav9236?style=for-the-badge"/>
+
+<img src="https://img.shields.io/github/stars/Gaurav9236?affiliations=OWNER&style=for-the-badge"/>
 
 </div>
 
@@ -33,6 +22,9 @@ Here are some ideas to get you started:
 
 ```javascript
 const gaurav = {
+
+    name: "Gaurav Yadav",
+
     role: [
         "Full Stack Developer",
         "Machine Learning Engineer",
@@ -45,67 +37,39 @@ const gaurav = {
         graduation: "2028"
     },
 
-    interests: [
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Deep Learning",
-        "Backend Development",
-        
-    ],
+  
 
-    currentlyLearning: [
-        
-        " MERN STACK"
-    ],
-
-    askMeAbout: [
-        "React",
-        "Node.js",
-        "Express",
-        "MongoDB",
-        "Python",
-        "PyTorch",
-        "REST APIs"
-    ],
-
-    motto:
-        "Building intelligent software that solves real-world problems."
-}
+ 
 ```
 
 ---
 
 # 🚀 What I Do
 
-💻 Develop modern Full Stack Web Applications
-
-🤖 Build AI & Machine Learning solutions
-
-📊 Train Deep Learning models using PyTorch
-
-⚡ Design scalable REST APIs
-
-🗄️ Work with MongoDB & SQL databases
-
-
+- 💻 Build Modern Full Stack Web Applications
+- 🤖 Develop Machine Learning Models
+- 🧠 Create AI-Powered Solutions
+- 📈 Train Deep Learning Models
+- ⚡ Build REST APIs
+- ☁️ Learning Cloud & DevOps
+- 🌍 Open Source Contributor
 
 ---
 
 # 🚀 Featured Projects
 
-## 🧠 TypeSense — AI Parkinson's Detection
+## 🧠 TypeSense — Early Parkinson's Detection
 
-> AI-powered Parkinson's Detection using Keystroke Dynamics
+> AI-based Parkinson's Detection using Keystroke Dynamics
 
-### Highlights
+### Features
 
 - LSTM Neural Network
 - PyTorch
 - Flask Backend
-- Groq API
 - Feature Engineering
-- Deep Learning
-- Real-time Prediction
+- Real-Time Prediction
+- Groq API Integration
 
 ---
 
@@ -115,57 +79,80 @@ const gaurav = {
 
 # 💻 Tech Stack
 
-## Languages
+## Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,c,python,java,js" />
-</p>
-
-## Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,react" />
-</p>
-
-## Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask" />
-</p>
-
-## Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</p>
-
-## Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" />
-</p>
-
-## Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux" />
-</p>
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
 
 ---
 
-# 📈 GitHub Statistics
+## Machine Learning
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow)
+![Scikit-Learn](https://img.shields.io/badge/ScikitLearn-F7931E?style=for-the-badge&logo=scikitlearn)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
+
+---
+
+## Backend
+
+![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
+![Express](https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express)
+![Flask](https://img.shields.io/badge/Flask-black?style=for-the-badge&logo=flask)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)
+
+---
+
+## Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwindcss)
+
+---
+
+## Database
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)
+
+---
+
+## Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
+
+---
+
+# 📊 GitHub Statistics
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Gaurav9236&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Gaurav9236&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gaurav9236&layout=compact&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gaurav9236&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=Gaurav9236&theme=tokyonight"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Gaurav9236&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gaurav9236&theme=tokyo-night"/>
 
 </p>
 
@@ -175,38 +162,53 @@ const gaurav = {
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Gaurav9236&theme=tokyonight&column=4"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Gaurav9236&theme=tokyonight&column=4&margin-w=15&margin-h=15"/>
 
 </p>
 
 ---
 
-# 🌱 Currently Learning
+# 🏅 Hackathon Highlights
 
-- Advanced MERN Stack
-- Machine Learning
-- Deep Learning
-- Data Structures & Algorithms
+| Event | Achievement |
+|--------|-------------|
+| Hacknovate | AI Productivity Project |
+| College Hackathon | Parkinson Detection System |
+| AI Project Expo | Healthcare AI Solution |
 
 ---
 
-# 📚 Current Focus
+# 📜 Certifications
 
-✔ Building AI-powered products
+- ✅ Full Stack Web Development – Udemy
+- ✅ HCL GUVI Certification
+- ✅ Machine Learning with Python
+- ✅ MongoDB Basics
+- ✅ Git & GitHub
 
-✔ Solving LeetCode Problems
+---
 
-✔ Learning scalable backend architecture
+# 🌱 Currently Learning
 
-✔ Exploring LLM Applications
+-  MERN Stack
+- Machine Learning
+- Deep Learning
 
-✔ Improving System Design Skills
+---
+
+# 🎯 2026 Goals
+
+- 🚀 Build Production-Ready AI Applications
+- 📦 Deploy Scalable Full Stack Projects
+- 🌍 Contribute to Open Source
+- 🧩 Master Data Structures & Algorithms
+- 🤖 Explore Generative AI & LLMs
 
 ---
 
 # 📫 Connect With Me
 
-<p>
+<p align="center">
 
 <a href="https://github.com/Gaurav9236">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
@@ -216,16 +218,18 @@ const gaurav = {
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
+<a href="mailto:enggaurav.eg@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
 </p>
 
 ---
 
 <div align="center">
 
-## ⚡ Fun Fact
+### 💡 "Building intelligent software that creates real-world impact."
 
-> I enjoy building AI products that bridge Machine Learning and Full Stack Development.
-
-⭐ Thanks for visiting my profile!
+⭐ If you like my work, consider following me and starring my repositories!
 
 </div>

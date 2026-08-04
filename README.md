@@ -1,4 +1,4 @@
-## Hi there 👋
+
 
 <!--
 **Gaurav9236/Gaurav9236** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -50,15 +50,12 @@ const gaurav = {
         "Machine Learning",
         "Deep Learning",
         "Backend Development",
-        "Cloud Computing"
+        
     ],
 
     currentlyLearning: [
-        "System Design",
-        "Docker",
-        "AWS",
-        "Kubernetes",
-        "Advanced MERN"
+        
+        " MERN STACK"
     ],
 
     askMeAbout: [
@@ -67,7 +64,6 @@ const gaurav = {
         "Express",
         "MongoDB",
         "Python",
-        "Flask",
         "PyTorch",
         "REST APIs"
     ],
@@ -91,7 +87,7 @@ const gaurav = {
 
 🗄️ Work with MongoDB & SQL databases
 
-☁️ Learning Cloud & DevOps
+
 
 ---
 
@@ -113,33 +109,9 @@ const gaurav = {
 
 ---
 
-## 🏥 Hospital Management System
 
-Complete MERN Stack Application
 
-### Features
 
-- JWT Authentication
-- Role Based Access
-- Appointment Booking
-- Doctor Dashboard
-- Admin Panel
-- MongoDB Database
-- REST APIs
-
----
-
-## 🤖 AI Internship Recommendation System
-
-Machine Learning based recommendation engine
-
-- Flask
-- Python
-- TF-IDF
-- NLP
-- Recommendation Engine
-
----
 
 # 💻 Tech Stack
 
@@ -214,10 +186,6 @@ Machine Learning based recommendation engine
 - Advanced MERN Stack
 - Machine Learning
 - Deep Learning
-- Docker
-- AWS
-- Kubernetes
-- System Design
 - Data Structures & Algorithms
 
 ---

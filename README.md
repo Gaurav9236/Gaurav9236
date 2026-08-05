@@ -21,7 +21,7 @@
 # 🧠 About Me
 
 ```javascript
-const gaurav = {
+ gaurav = {
 
     name: "Gaurav Yadav",
 

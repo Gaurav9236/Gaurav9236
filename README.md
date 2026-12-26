@@ -57,18 +57,69 @@
 
 # 🚀 Featured Projects
 
+# 🚀 Featured Projects
+
 ## 🧠 TypeSense — Early Parkinson's Detection
 
-> AI-based Parkinson's Detection using Keystroke Dynamics
+> AI-based Parkinson's detection system using keystroke dynamics and machine learning to support early risk assessment.
 
-### Features
+### ✨ Key Features
+- 🧠 Random Forest Machine Learning Model
+- 📊 Keystroke Dynamics Feature Extraction
+- 🔍 Data Preprocessing and Feature Engineering
+- 🐍 Flask REST API Backend
+- 🤖 Charak AI Assistant with English, Hindi & Hinglish Support
+- 🌐 Interactive Healthcare Dashboard
+- 📱 Progressive Web App (PWA)
+- 📷 Exercise Feedback using OpenCV
 
-- LSTM Neural Network
-- PyTorch
-- Flask Backend
-- Feature Engineering
-- Real-Time Prediction
-- Groq API Integration
+**Tech Stack:** Python, Scikit-learn, Flask, SQLite, JavaScript, OpenCV, Groq API
+
+🏆 **Achievement:** Special Mention at Global AI Summit 2026 Showcase, Bennett University.
+
+---
+
+## 🤖 ResolveAI — Autonomous AI Support Desk
+
+> An AI-powered customer support platform designed to streamline ticket management, automate support workflows, and assist agents with intelligent AI-generated responses.
+
+### ✨ Key Features
+- 🎫 Automated Ticket Creation and Management
+- 🤖 AI-Powered Support using Groq API
+- 🧠 Intelligent Ticket Classification and Resolution Assistance
+- 📚 Knowledge Base and AI-Assisted Responses
+- 👥 Role-Based Authentication and Authorization
+- 📊 Admin Dashboard and Support Analytics
+- 🔔 Notification Management System
+- 📝 Audit Logs and Activity Tracking
+- ⚡ RESTful API Integration
+
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB, JWT, Groq API
+
+🔗 **Live Demo:** https://resolve-ai-ebon.vercel.app  
+🔗 **Backend:** https://resolveai-axqv.onrender.com  
+🔗 **GitHub:** [Add Repository Link]
+
+---
+
+## 💻 CodeSphere — AI-Powered Developer Learning Platform
+
+> An interactive developer learning platform that helps programmers improve their coding skills through AI-powered assistance, DSA challenges, and personalized learning roadmaps.
+
+### ✨ Key Features
+- 🧩 Interactive DSA Coding Challenges
+- 🤖 AI-Powered Coding Tutor using Groq API
+- 🗺️ Personalized Learning Roadmaps
+- 💻 Interactive Code Editor
+- 🔥 60-Day Coding Challenge with Streak Tracking
+- 🏆 Leaderboards and Performance Tracking
+- 📄 AI-Based Resume ATS Keyword Scoring
+- 🔐 Secure Authentication using JWT
+- ⚡ RESTful API Integration
+
+**Tech Stack:** React.js, JavaScript, Node.js, Express.js, MongoDB, JWT, Groq API
+
+🔗 **GitHub:** [Add Repository Link]
 
 ---
 
